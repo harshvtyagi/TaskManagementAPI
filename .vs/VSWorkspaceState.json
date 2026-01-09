@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\TaskManagementAPI\\Data",
+    "\\TaskManagementAPI\\DTOs",
+    "\\TaskManagementAPI\\DTOs\\Task",
+    "\\TaskManagementAPI\\DTOs\\User",
+    "\\TaskManagementAPI\\Middleware",
+    "\\TaskManagementAPI\\Migrations",
+    "\\TaskManagementAPI\\Models",
+    "\\TaskManagementAPI\\Models\\Entities",
+    "\\TaskManagementAPI\\Models\\Enums"
+  ],
+  "SelectedNode": "\\TaskManagementAPI",
+  "PreviewInSolutionExplorer": false
+}

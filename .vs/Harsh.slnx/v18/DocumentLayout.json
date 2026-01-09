@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Models\\Enums\\TaskState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskPriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Models\\Enums\\TaskPriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Entities\\TaskItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Models\\Entities\\TaskItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContextFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Data\\AppDbContextFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\TasksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagementAPI\\Controllers\\TasksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\appsettings.json",
+              "RelativeToolTip": "TaskManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T18:38:05.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Program.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:37:38.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskState.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskState.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Models\\Enums\\TaskState.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskState.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Models\\Enums\\TaskState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:37:11.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskPriority.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskPriority.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Models\\Enums\\TaskPriority.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Enums\\TaskPriority.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Models\\Enums\\TaskPriority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:37:09.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Models\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Models\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Models\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:53.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260108172926_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:49.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260108172926_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Migrations\\20260108172926_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:48.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:45.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Middleware\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:41.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\User\\UserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:36.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\User\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:34.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdatsTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\Task\\UpdatsTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:31.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdataTaskStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\Task\\UpdataTaskStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:30.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\Task\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:28.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs",
+              "RelativeToolTip": "TaskManagementAPI\\DTOs\\Task\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:22.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:17.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:12.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:36:04.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagementAPI\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\dev\\OneDrive\\Desktop\\Harsh\\TaskManagementAPI\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagementAPI\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:35:45.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

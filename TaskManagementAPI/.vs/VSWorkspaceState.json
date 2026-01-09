@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs\\Task",
+    "\\DTOs\\User",
+    "\\Middleware",
+    "\\Models",
+    "\\Models\\Entities",
+    "\\Models\\Enums"
+  ],
+  "PreviewInSolutionExplorer": false
+}
